@@ -1,7 +1,7 @@
 from collections import deque
 
-f = open("Cerinta1.in")
-w = open("Cerinta1.out", "w")
+f = open("conv1.in")
+w = open("conv1.out", "w")
 
 #nr_stari = f.readline().strip()
 stari = {x for x in f.readline().strip().split(" ")}
