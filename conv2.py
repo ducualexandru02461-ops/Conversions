@@ -1,5 +1,5 @@
-f = open("Cerinta2.in")
-w = open("Cerinta2.out", "w")
+f = open("conv2.in")
+w = open("conv2.out", "w")
 
 stari = {x for x in f.readline().strip().split(" ")}
 alfabet = [x for x in f.readline().strip().split(" ")]
